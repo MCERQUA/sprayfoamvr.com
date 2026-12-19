@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { Navbar } from "@/components/sections/Navbar";
 import { Hero } from "@/components/sections/Hero";
 import { TopicsGrid } from "@/components/sections/TopicsGrid";
@@ -42,6 +43,10 @@ const homeFAQs = [
       "Use the Get Updates form on this site. We track genuine developments in this space and will report on them accurately and sourced — this page exists specifically to do that honestly, not to hype a product that doesn't exist.",
   },
 ];
+
+export const metadata: Metadata = {
+  alternates: { canonical: "https://sprayfoamvr.com" },
+};
 
 export default function HomePage() {
   return (
