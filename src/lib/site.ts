@@ -3,9 +3,6 @@ export const site = {
   tagline: "Where Virtual Reality Could Take Spray Foam Training & Sales",
   domain: "sprayfoamvr.com",
   url: "https://www.sprayfoamvr.com",
-  phone: "844-967-5247",
-  phoneDigits: "+18449675247",
-  email: "josh@contractorschoiceagency.com",
   address: {
     street: "12220 E Riggs Rd",
     city: "Chandler",

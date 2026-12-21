@@ -1,8 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { Send, CheckCircle, Phone } from "lucide-react";
+import { Send, CheckCircle } from "lucide-react";
 import { FadeIn } from "@/components/animations/FadeIn";
-import { site } from "@/lib/site";
 
 const roles = [
   "Spray Foam Installer / Business Owner",
@@ -69,11 +68,7 @@ export function UpdatesForm() {
             <h2 className="text-3xl font-heading font-bold">You&apos;re On the List</h2>
             <p className="mt-4 text-lg text-muted-foreground">
               We&apos;ll keep you posted as CCA tracks real developments in VR training and
-              visualization tools for the spray foam industry. Questions sooner? Call{" "}
-              <a href={`tel:${site.phoneDigits}`} className="text-primary font-semibold">
-                {site.phone}
-              </a>
-              .
+              visualization tools for the spray foam industry.
             </p>
           </FadeIn>
         </div>
@@ -144,13 +139,6 @@ export function UpdatesForm() {
         {isSubmitting ? "Submitting..." : (<>Get Updates <Send className="w-4 h-4" /></>)}
       </button>
 
-      <p className="text-center text-sm text-muted-foreground">
-        Prefer to talk? Call{" "}
-        <a href={`tel:${site.phoneDigits}`} className="inline-flex items-center gap-1 text-primary font-semibold">
-          <Phone className="w-3.5 h-3.5" />
-          {site.phone}
-        </a>
-      </p>
     </form>
   );
 }

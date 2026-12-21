@@ -51,7 +51,7 @@ export const metadata: Metadata = {
 export default function HomePage() {
   return (
     <main>
-      <Navbar businessName={site.businessName} phone={site.phone} />
+      <Navbar businessName={site.businessName} />
 
       <Hero
         title="Where Virtual Reality Could Take Spray Foam Training & Sales"

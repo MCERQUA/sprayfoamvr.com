@@ -51,8 +51,6 @@ const orgSchema = {
   description:
     "Thought-leadership and emerging-technology resource on virtual reality's potential applications in the spray foam insulation industry — training and sales visualization — backed by Contractors Choice Agency.",
   url: site.url,
-  telephone: site.phoneDigits,
-  email: site.email,
   address: {
     "@type": "PostalAddress",
     streetAddress: site.address.street,
